@@ -1,0 +1,36 @@
+CARA PASANG PWA EKSTRAKURIKULER SMANPRO
+=======================================
+
+1. LINK APPS SCRIPT SUDAH TERPASANG
+   index.html sudah berisi link /exec Ekstrakurikuler. Tidak perlu diedit.
+
+2. PASTIKAN APPS SCRIPT BOLEH DITAMPILKAN DI DALAM PWA
+   Di Code.gs, fungsi doGet harus memakai:
+     .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL)
+     .addMetaTag('viewport','width=device-width, initial-scale=1')
+   (Kalau versi lama sudah tampil di PWA, ini sudah beres.)
+
+3. UNGGAH KE GITHUB
+   Repo: dumyatipasca-code/ekstrakurikuler-smanpro
+   - Add file → Upload files
+   - Seret SEMUA file ini (index.html, manifest.webmanifest, sw.js,
+     icon-192.png, icon-512.png, icon-maskable-192.png,
+     icon-maskable-512.png, apple-touch-icon.png, favicon.png)
+   - Pilih timpa (replace) file lama → Commit changes
+   - Tunggu 1–2 menit sampai GitHub Pages diperbarui.
+   - Jika ada manifest.json lama, boleh dihapus.
+
+4. PERBARUI DI HP
+   - Buka https://dumyatipasca-code.github.io/ekstrakurikuler-smanpro/
+     di Chrome, tarik layar ke bawah (refresh) 1–2 kali.
+   - Jika ikon lama masih muncul di layar utama: hapus aplikasi
+     lama, lalu buka lagi link di atas dan ketuk "Pasang".
+   - iPhone: buka di Safari → Bagikan → Tambah ke Layar Utama.
+
+5. SETIAP KALI MENGUBAH FILE PWA
+   Buka sw.js, naikkan versi: 'ekstra-smanpro-v4' → 'ekstra-smanpro-v5'.
+
+File icon.svg dan icon-maskable.svg adalah sumber desain logo
+(bisa dibuka/diedit di Inkscape/Canva); tidak wajib diunggah.
+logo-sekolah.png = logo SMAN 1 Pronojiwo tanpa latar putih (transparan),
+bisa dipakai juga di aplikasi Apps Script atau dokumen lain.
